@@ -29,35 +29,42 @@ Communication is streamed with BigPipe. In next version Play! (3.0) this solutio
 
 ### Starting app in dev mode
 
-* cd {your_path_to_project}/play-main-microservice-app
-* ./activator run -Dhttp.port=9003
-* cd {your_path_to_project}/service-backend
-* ./activator run -Dhttp.port=9002
-* cd {your_path_to_project}/service-one
-* ./activator run -Dhttp.port=9001
-
+```shell
+cd {your_path_to_project}/play-main-microservice-app
+./activator run -Dhttp.port=9003
+cd {your_path_to_project}/service-backend
+./activator run -Dhttp.port=9002
+cd {your_path_to_project}/service-one
+./activator run -Dhttp.port=9001
+```
 
 ### Starting app in prod mode
 
 You need to deploy all 3 microservices separately.
 
-* cd {your_path_to_project}/play-main-microservice-app
-* ./activator stage
-* cd {your_path_to_project}/service-backend
-* ./activator stage
-* cd {your_path_to_project}/service-one
-* ./activator stage
+```shell
+cd {your_path_to_project}/play-main-microservice-app
+./activator stage
+cd {your_path_to_project}/service-backend
+./activator stage
+cd {your_path_to_project}/service-one
+./activator stage
+```
 
-
-* **change configurations**
-* cd {your_path_to_project}/play-main-microservice-app/target/universal/stage/conf
-* cd {your_path_to_project}/service-backend/target/universal/stage/conf
-* cd {your_path_to_project}/service-one/target/universal/stage/conf
+**change configurations**
+```shell
+cd {your_path_to_project}/play-main-microservice-app/target/universal/stage/conf
+cd {your_path_to_project}/service-backend/target/universal/stage/conf
+cd {your_path_to_project}/service-one/target/universal/stage/conf
+```
 
 
 * **rerun**
-* cd {your_path_to_project}/XXX/target/universal/stage/bin
-* ./XXXXXX -Dhttp.port=XXXX
+
+```shell
+cd {your_path_to_project}/XXX/target/universal/stage/bin
+./XXXXXX -Dhttp.port=XXXX
+```
 
 
 ## Testing with Gatling
