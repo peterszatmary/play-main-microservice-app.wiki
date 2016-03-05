@@ -27,7 +27,35 @@ Communication is streamed with BigPipe. In next version Play! (3.0) this solutio
 
 ## Deployment
 
-You need to deploy all 3 microservices separately. ... TODO ...
+### Starting app in dev mode
+
+* cd {your_path_to_project}/play-main-microservice-app
+* ./activator run -Dhttp.port=9003
+* cd {your_path_to_project}/service-backend
+* ./activator run -Dhttp.port=9002
+* cd {your_path_to_project}/service-one
+* ./activator run -Dhttp.port=9001
+
+
+### Starting app in prod mode
+
+You need to deploy all 3 microservices separately.
+
+* cd {your_path_to_project}/play-main-microservice-app
+* ./activator stage
+* cd {your_path_to_project}/service-backend
+* ./activator run stage
+* cd {your_path_to_project}/service-one
+* ./activator stage
+
+
+* **change configurations**
+* cd {your_path_to_project}/XXX/target/universal/stage/conf
+
+* **rerun**
+* cd {your_path_to_project}/XXX/target/universal/stage/bin
+* ./XXXXXX -Dhttp.port=XXXX
+
 
 ## Testing with Gatling
 
