@@ -55,6 +55,10 @@ cd {your_path_to_project}/service-one
 ./activator stage
 ```
 
+For more information [see](https://www.playframework.com/documentation/2.4.x/Production).
+
+After stage all 3 modules was target directory created for you.
+
 **Change configurations**
 ```shell
 cd {your_path_to_project}/play-main-microservice-app/target/universal/stage/conf
