@@ -25,7 +25,7 @@ Communication is streamed with BigPipe. In next version Play! (3.0) this solutio
 
 ## Cloning the project
 
-## Deployment
+## Running the app
 
 ### Starting app in dev mode
 
@@ -44,13 +44,16 @@ You need to deploy all 3 microservices separately.
 * cd {your_path_to_project}/play-main-microservice-app
 * ./activator stage
 * cd {your_path_to_project}/service-backend
-* ./activator run stage
+* ./activator stage
 * cd {your_path_to_project}/service-one
 * ./activator stage
 
 
 * **change configurations**
-* cd {your_path_to_project}/XXX/target/universal/stage/conf
+* cd {your_path_to_project}/play-main-microservice-app/target/universal/stage/conf
+* cd {your_path_to_project}/service-backend/target/universal/stage/conf
+* cd {your_path_to_project}/service-one/target/universal/stage/conf
+
 
 * **rerun**
 * cd {your_path_to_project}/XXX/target/universal/stage/bin
