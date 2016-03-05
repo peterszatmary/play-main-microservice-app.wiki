@@ -25,6 +25,10 @@ Communication is streamed with BigPipe. In next version Play! (3.0) this solutio
 
 ## Cloning the project
 
+
+... TODO ...
+
+
 ## Running the app
 
 ### Starting app in dev mode
