@@ -31,6 +31,8 @@ Communication is streamed with BigPipe. In next version Play! (3.0) this solutio
 
 ## Running the app
 
+To trying the app you have two posibilities. Starting app in dev mode or starting app in prod mode.
+
 ### Starting app in dev mode
 
 ```shell
