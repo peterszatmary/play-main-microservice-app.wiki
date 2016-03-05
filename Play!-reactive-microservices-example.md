@@ -48,6 +48,8 @@ cd {your_path_to_project}/service-one
 
 You need to deploy all 3 microservices separately.
 
+**Building apps**
+
 ```shell
 cd {your_path_to_project}/play-main-microservice-app
 ./activator stage
