@@ -7,6 +7,13 @@ On next lines I describe how try this project, how deploy it ...
 Be aware it is just simple show case ! 
 
 
+## What about is this repository 
+
+
+- deduping service calls
+- streaming responses to client with BigPipe (fast enough)
+- Microservices and Play!
+- all with Java 8
 ## Usage
 
 Microservice architecture is created by 3 standalone microservices (these are just simple Play! standalone apps)
@@ -90,10 +97,3 @@ cd {your_path_to_project}/service-one/target/universal/stage/conf
 ... comming soon ...
 
 
-## What about is this repository 
-
-
-- deduping service calls
-- streaming responses to client with BigPipe (fast enough)
-- Microservices and Play!
-- all with Java 8
