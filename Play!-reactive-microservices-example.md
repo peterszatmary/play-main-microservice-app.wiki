@@ -69,12 +69,18 @@ cd {your_path_to_project}/service-one/target/universal/stage/conf
 ```
 
 
-**Rerun**
+**Run**
 
 ```shell
-cd {your_path_to_project}/XXX/target/universal/stage/bin
-./XXXXXX -Dhttp.port=XXXX
+cd {your_path_to_project}/play-main-microservice-app/target/universal/stage/bin
+./xxxxx -Dhttp.port=9003
+cd {your_path_to_project}/service-backend/target/universal/stage/bin
+./xxxxx -Dhttp.port=9002
+cd {your_path_to_project}/service-one/target/universal/stage/bin
+./xxxxx -Dhttp.port=9001
 ```
+
+
 
 
 ## Testing with Gatling
