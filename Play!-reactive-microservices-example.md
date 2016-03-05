@@ -63,13 +63,6 @@ For more information [see](https://www.playframework.com/documentation/2.4.x/Pro
 
 After stage all 3 modules was target directory created for you.
 
-**Change configurations**
-```shell
-cd {your_path_to_project}/play-main-microservice-app/target/universal/stage/conf
-cd {your_path_to_project}/service-backend/target/universal/stage/conf
-cd {your_path_to_project}/service-one/target/universal/stage/conf
-```
-
 
 **Run**
 
@@ -82,6 +75,13 @@ cd {your_path_to_project}/service-one/target/universal/stage/bin
 ./xxxxx -Dhttp.port=9001
 ```
 
+
+**Change configurations**
+```shell
+cd {your_path_to_project}/play-main-microservice-app/target/universal/stage/conf
+cd {your_path_to_project}/service-backend/target/universal/stage/conf
+cd {your_path_to_project}/service-one/target/universal/stage/conf
+```
 
 
 
