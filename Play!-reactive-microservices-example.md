@@ -14,6 +14,8 @@ Be aware it is just simple show case !
 - streaming responses to client with BigPipe (fast enough)
 - Microservices and Play!
 - all with Java 8
+
+
 ## Usage
 
 Microservice architecture is created by 3 standalone microservices (these are just simple Play! standalone apps)
