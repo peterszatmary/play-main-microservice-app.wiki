@@ -51,7 +51,7 @@ cd {your_path_to_project}/service-one
 ./activator stage
 ```
 
-**change configurations**
+**Change configurations**
 ```shell
 cd {your_path_to_project}/play-main-microservice-app/target/universal/stage/conf
 cd {your_path_to_project}/service-backend/target/universal/stage/conf
@@ -59,7 +59,7 @@ cd {your_path_to_project}/service-one/target/universal/stage/conf
 ```
 
 
-* **rerun**
+**Rerun**
 
 ```shell
 cd {your_path_to_project}/XXX/target/universal/stage/bin
