@@ -88,3 +88,12 @@ cd {your_path_to_project}/service-one/target/universal/stage/conf
 ## Testing with Gatling
 
 ... comming soon ...
+
+
+## What about is this repository 
+
+
+- deduping service calls
+- streaming responses to client with BigPipe (fast enough)
+- Microservices and Play!
+- all with Java 8
