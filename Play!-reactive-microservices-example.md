@@ -35,7 +35,14 @@ Communication is streamed with BigPipe. In next version Play! (3.0) this solutio
 ## Cloning the project
 
 
-... TODO ...
+You need to clone all 3 standalone Play! projects
+
+```shell
+cd {your_project_super_dir}
+git clone https://github.com/peterszatmary/play-service-backend.git
+git clone https://github.com/peterszatmary/play-service-one.git
+git clone https://github.com/peterszatmary/play-main-microservice-app.git
+```
 
 
 ## Running the app
