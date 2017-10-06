@@ -100,9 +100,3 @@ cd {your_path_to_project}/service-one/target/universal/stage/conf
 ```
 
 
-
-## Testing with Gatling
-
-... comming soon ...
-
-
